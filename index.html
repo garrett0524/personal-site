@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Garrett Davis</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --paper:#f7f4ee;
+    --paper2:#f1ede4;
+    --ink:#22201c;
+    --soft:#54504a;
+    --faint:#8a857a;
+    --rule:#e2dccf;
+    --accent:#3a5a7a;
+    --serif:'Newsreader',Georgia,serif;
+    --sans:'Inter',system-ui,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--paper);color:var(--ink);
+    font-family:var(--sans);font-size:17px;line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  ::selection{background:var(--accent);color:var(--paper)}
+  a{color:inherit}
+  .wrap{max-width:660px;margin:0 auto;padding:0 30px}
+
+  .top{padding:38px 0 0}
+  .top .wrap{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px}
+  .name{font-family:var(--serif);font-size:19px;font-weight:600;letter-spacing:-.01em}
+  .top nav{display:flex;gap:22px;font-size:14.5px}
+  .top nav a{color:var(--soft);text-decoration:none;transition:color .15s;border-bottom:1px solid transparent;padding-bottom:1px}
+  .top nav a:hover{color:var(--accent);border-color:var(--accent)}
+  @media(max-width:520px){.top nav{gap:16px;font-size:13.5px}}
+
+  .intro{padding:64px 0 20px}
+  .intro h1{
+    font-family:var(--serif);font-weight:500;
+    font-size:clamp(30px,5.4vw,46px);line-height:1.14;letter-spacing:-.02em;
+    margin-bottom:24px;
+  }
+  .intro p{font-size:18px;color:var(--soft);margin-bottom:18px;max-width:590px}
+  .intro p:last-child{margin-bottom:0}
+  .intro strong{color:var(--ink);font-weight:600}
+
+  .band{padding:52px 0 0}
+  .band-label{
+    font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.13em;
+    text-transform:uppercase;color:var(--faint);
+    padding-bottom:14px;margin-bottom:28px;border-bottom:1px solid var(--rule);
+  }
+
+  .track{display:flex;gap:40px;flex-wrap:wrap;align-items:baseline;margin-bottom:6px}
+  .track .fig{font-family:var(--serif);font-size:38px;font-weight:600;letter-spacing:-.02em;line-height:1}
+  .track .fig small{font-size:.5em;color:var(--accent);font-weight:500}
+  .track .cap{font-size:14px;color:var(--soft);max-width:150px;line-height:1.4}
+  .track .item{display:flex;gap:13px;align-items:baseline}
+  .track-note{font-size:15px;color:var(--faint);margin-top:16px}
+
+  .prose p{color:var(--soft);margin-bottom:17px;max-width:590px}
+  .prose p strong{color:var(--ink);font-weight:600}
+  .prose p:last-child{margin-bottom:0}
+
+  .builds{margin-top:4px}
+  .build{padding:22px 0;border-bottom:1px solid var(--rule);display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:baseline}
+  .build:last-child{border-bottom:none}
+  .build .yr{font-family:var(--serif);font-size:15px;color:var(--faint);white-space:nowrap;padding-top:2px}
+  .build h3{font-family:var(--serif);font-size:20px;font-weight:600;letter-spacing:-.01em;margin-bottom:5px}
+  .build p{font-size:15.5px;color:var(--soft);line-height:1.55}
+  .build .kit{margin-top:8px;font-size:13px;color:var(--faint)}
+  @media(max-width:520px){.build{grid-template-columns:1fr;gap:5px}.build .yr{padding-top:0}}
+
+  .end{padding:56px 0 84px}
+  .end h2{font-family:var(--serif);font-weight:500;font-size:clamp(25px,4.6vw,34px);letter-spacing:-.02em;margin-bottom:16px}
+  .end p{color:var(--soft);margin-bottom:26px;max-width:520px}
+  .end .row{display:flex;gap:10px;flex-wrap:wrap}
+  .end .row a{
+    font-size:15px;text-decoration:none;color:var(--ink);
+    padding:11px 18px;border:1px solid var(--rule);border-radius:100px;
+    background:var(--paper2);transition:all .16s;
+  }
+  .end .row a:hover{border-color:var(--accent);color:var(--accent)}
+  .end .row a.primary{background:var(--accent);color:var(--paper);border-color:var(--accent)}
+  .end .row a.primary:hover{background:#2e4a66}
+
+  footer{border-top:1px solid var(--rule);font-size:13.5px;color:var(--faint)}
+  footer .wrap{padding:22px 30px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+</style>
+</head>
+<body>
+
+  <div class="top">
+    <div class="wrap">
+      <span class="name">Garrett Davis</span>
+      <nav>
+        <a href="#story">Background</a>
+        <a href="#build">What I build</a>
+        <a href="#end">Contact</a>
+      </nav>
+    </div>
+  </div>
+
+  <header class="intro">
+    <div class="wrap">
+      <h1>I sell for a living, and I build the stuff I sell.</h1>
+      <p>I've got a CS degree but I ended up in sales, and turns out I'm good at it. <strong>$2.7M closed in the last 16 months, straight commission, top 12% of 40 reps.</strong> On the side I build real infrastructure, so when a customer starts talking technical, I actually get it.</p>
+      <p>That's the whole pitch. I can talk to the engineer and still close the deal.</p>
+    </div>
+  </header>
+
+  <section class="band" id="story">
+    <div class="wrap">
+      <div class="band-label">The numbers</div>
+      <div class="track">
+        <div class="item"><div class="fig">$2.7<small>M</small></div><div class="cap">closed in 16 months</div></div>
+        <div class="item"><div class="fig">Top 12<small>%</small></div><div class="cap">of a 40-rep team</div></div>
+      </div>
+      <div class="track-note">Straight commission, self-taught, started with zero sales experience.</div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap prose">
+      <div class="band-label">How I got here</div>
+      <p>First job out of school was a backend role fixing small web bugs. Paid fine, but I dreaded going in. So I took a chance at something totally different: selling home improvement, straight commission, no safety net.</p>
+      <p>Nobody thought it'd work. I studied the sales process day and night, watched everything I could get my hands on, and after a few months I hit my stride and climbed to the top of the board. First time work didn't feel like work.</p>
+      <p>Now I want to aim that at something bigger. Technical sales, where actually knowing the product is the edge.</p>
+    </div>
+  </section>
+
+  <section class="band" id="build">
+    <div class="wrap">
+      <div class="band-label">What I build</div>
+      <div class="builds">
+        <div class="build">
+          <div class="yr">2025</div>
+          <div>
+            <h3>Tessera</h3>
+            <p>I source, close, and deploy wireless hardware at venues around Long Island and NYC. Whole loop: cold outreach, closing the owner, installing it myself, getting the network live.</p>
+            <div class="kit">UniFi · RadSec · DigitalOcean · Solana</div>
+          </div>
+        </div>
+        <div class="build">
+          <div class="yr">2025</div>
+          <div>
+            <h3>My own CRM</h3>
+            <p>Got sick of clunky sales tools so I built my own. Contact enrichment, automated email sequences, live integration with the software my customers already run. It's what I actually sell out of.</p>
+            <div class="kit">Apollo · REST APIs · automation</div>
+          </div>
+        </div>
+        <div class="build">
+          <div class="yr">2025</div>
+          <div>
+            <h3>On-chain data pipeline</h3>
+            <p>Real-time system that pulls in blockchain transactions, cleans them up, and flags the ones worth acting on. Building it taught me how brutal raw live data is until someone makes it usable.</p>
+            <div class="kit">Python · Postgres · WebSockets</div>
+          </div>
+        </div>
+        <div class="build">
+          <div class="yr">2026</div>
+          <div>
+            <h3>Fractals</h3>
+            <p>Contributed to mobile product at an early-stage infrastructure startup. Helped shape a grant proposal and prototyped the app that scouts new deployment sites.</p>
+            <div class="kit">React Native · Expo</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="end" id="end">
+    <div class="wrap">
+      <h2>If this sounds like your kind of hire, reach out.</h2>
+      <p>I'm after a technical sales role where knowing how the product works is an advantage, not an afterthought. If that's who you're looking for, let's talk.</p>
+      <div class="row">
+        <a class="primary" href="mailto:garrettpdavis@yahoo.com">garrettpdavis@yahoo.com</a>
+        <a href="https://linkedin.com/in/garrettpdavis" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/garrett0524" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <span>Garrett Davis</span>
+      <span>New York, NY</span>
+    </div>
+  </footer>
+
+</body>
+</html>
